@@ -1,22 +1,37 @@
-# CS5551-Advanced Software Engineering-Project
+### CS5551-Advanced Software Engineering-Project
 
 ### MEDICATION TAKEBACK CATALOGING APP 
 
 ### **Professor**: Yug Yung Lee
 
-## Increment 1
+# Increment 1
 
-1. Introduction:
+## Introduction:
 
-2. Project Goal:
+## Project Goal:
 
-3. Project Objectives:
+## Project Objectives:
 
-4. Features:
+## Features:
 
-5. Significance:
+## Significance:
 
-6. Existing services:
+## Existing services and Widgets:
 
+1. RX Image API Services:
 
+Please check the following link for more information.
 
+https://lhncbc.nlm.nih.gov/rximage-api
+
+2. ID My Pill API Services:
+
+Please check the following link for more information.
+
+http://www.idmypill.com/blog/
+
+3. CAMERA :
+
+We use Camera to take pictures of the pill so that we can get the details of the pill using API.
+
+4.

@@ -21,6 +21,14 @@
 
 
 ## Project Objectives:
+1.  Illustrate the degree to which controlled prescription medications remain unused.
+
+2.  Identify specific classes/agents that are more likely to remain unused.
+
+3.  The objective of the system is to record all the features/details of the medications quantity prescribed and quantity remaining at the take-back events and generates the reports for public awareness and research motive.
+
+4.  Provide recommendations for reducing the accumulation of medications in homes.
+ 
 
 ## Features:
 

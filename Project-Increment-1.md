@@ -1,6 +1,7 @@
 ### CS5551-Advanced Software Engineering-Project
 
-### MEDICATION TAKEBACK CATALOGING APP 
+### MEDICATION TAKEBACK CATALOGING APP
+(by Team-1)
 
 ### **Professor**: Yug Yung Lee
 
@@ -32,4 +33,4 @@
 
     We use Camera to take pictures of the pill so that we can get the details of the pill using API.
 
-**4. **
+

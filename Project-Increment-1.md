@@ -2,7 +2,7 @@
 
 ### MEDICATION TAKEBACK CATALOGING APP 
 
-**Professor**: Yug Yung Lee
+### **Professor**: Yug Yung Lee
 
 ## Increment 1
 

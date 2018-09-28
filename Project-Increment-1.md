@@ -4,8 +4,6 @@
 
 ### **Professor**: Yug Yung Lee
 
-# Increment 1
-
 ## Introduction:
 
 ## Project Goal:
@@ -34,4 +32,4 @@
 
     We use Camera to take pictures of the pill so that we can get the details of the pill using API.
 
-4.
+**4. **

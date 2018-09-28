@@ -29,6 +29,7 @@
     http://www.idmypill.com/blog/
 
 **3. CAMERA:**
+
     We use Camera to take pictures of the pill so that we can get the details of the pill using API.
 
 

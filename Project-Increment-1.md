@@ -18,7 +18,7 @@
 
 ## Project Goal:
 
-
+we wish to educate the community and bring awareness to the following issues regarding the disposal of unused, unwanted and expired medications.
 
 ## Project Objectives:
 1.  Illustrate the degree to which controlled prescription medications remain unused.

@@ -32,7 +32,48 @@
 
 ## Features:
 
+  Our Medication take-back application can be accessible by all the authorized members. The system will have the features like,
+
+1. Built using an IONIC platform.
+
+2. Can be used on iPhone and Android mobile phones.
+
+3. Tested on Android and IOS platform.
+
+4. Scan the medicine using a camera.
+
+5. Report generation.
+
+6. The generated data will be auto-filled.
+
+7. Data which is collected will be saved in the database
+
+8. Gathering the details of the medication.
+
+9. Generation of the report on daily, weekly, monthly ranges and based on the event place.
+
+10. The data is open to researchers to download.
+
+
 ## Significance:
+
+1. To bring awareness among people of safe disposal of unwanted medications. 
+
+2. Teen abuse of prescription medications.
+
+3. Safety and accidental poisoning of children and family pets.
+
+4. Keeping our environment clean of toxins from medications. 
+
+## SCREENS
+
+1. Login Page
+
+2. Registration Page
+
+3. Contact Us
+
+4. About Us
 
 ## Existing services and Widgets:
 

@@ -103,11 +103,12 @@ Please check the following link for more information.
 
 Please check the following link for more information.
 
-<a href="http://www.idmypill.com/blog/>http://www.idmypill.com/blog/</a>
+<a href="http://www.idmypill.com/blog/>http://www.idmypill.com/blog/">http://www.idmypill.com/blog/>http://www.idmypill.com/blog/</a>
 
 **3. CAMERA:**
 
-We use Camera to take pictures of the pill so that we can get the details of the pill using REST services .
+We use Camera to take pictures of the pill so that we can get the details of the pill using REST services.
+
 
 
 

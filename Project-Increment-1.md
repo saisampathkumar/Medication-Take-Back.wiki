@@ -114,7 +114,7 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Login%20Page(wire%20frame).png" width="450px" height="500px"><br/>
 <h4>Registration Page</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Registration%20Page(wire%20frame).png" width="450px" height="500px">
-<h6>Home Page</h6>
+<h4>Home Page</h4>
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Main%20Page%20(wire%20frame).png" width="450px" height="500px">
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/MEDICINE%20DETAILS%20FIRST%20PAGE(wire%20frame).png" width="450px" height="500px">

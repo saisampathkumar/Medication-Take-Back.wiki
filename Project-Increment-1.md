@@ -119,9 +119,10 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Main%20Page%20(wire%20frame).png" width="450px" height="500px">
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/MEDICINE%20DETAILS%20FIRST%20PAGE(wire%20frame).png" width="450px" height="500px">
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/MEDICINE%20DETAILS%20SECOND%20PAGE(wire%20frame)%20.png" width="450px" height="500px"/>
+<h3>After capturing the picture. All the required details about the medicine will be autofilled from REST services. </h3>
+
 <h3>Architecture diagram/Sequence diagram/Class diagram </h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Class%20Diagram%20.png" >
-
 
 <h3>Write User Stories /Use Case/Service description </h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/USE%20CASE%20DIAGRAMS.png" >
@@ -168,8 +169,10 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <h3>Work to be completed</h3>
 <h4>Increment 2 Issues</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2_issues.JPG">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2.JPG">
 <h4>Increment 3 Issues</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3_issues.JPG">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3.JPG">
 
 <h4>Bibliography</h4>
 <ul><li><a href="https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/</a></li><br/>

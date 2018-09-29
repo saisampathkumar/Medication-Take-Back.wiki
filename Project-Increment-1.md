@@ -165,10 +165,15 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <p>Burndown chart for Increment 1:</p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment1.JPG">
 <h4>Work to be completed</h4>
-<h4>Incremment 2 Issues</h4>
+<h4>Increment 2 Issues</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2_issues.JPG">
-<h4>Incremment 3 Issues</h4>
+<h4>Increment 3 Issues</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3_issues.JPG">
+
+<h4>Bibliography</h4>
+<a href="https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/</a>
+<a href="https://ionicframework.com/docs/intro/tutorial/">https://ionicframework.com/docs/intro/tutorial/</a>
+
 </body>
 </html>
 

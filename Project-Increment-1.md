@@ -94,20 +94,18 @@ Note: Development is in progress for Contact Page & About Page
 ## Existing services and Widgets:
 
 **1. RX Image API Services:**
-
-Please check the following link for more information.
-
+The API request has the form:
+http://rximage.nlm.nih.gov/api/{apiName}/{apiVersion}/{resourcePath}?{parameters}
+Below is the link for more information.
 <a href="https://lhncbc.nlm.nih.gov/rximage-api"> https://lhncbc.nlm.nih.gov/rximage-api</a>
 
 **2. ID My Pill API Services:**
-
-Please check the following link for more information.
-
 <a href="http://www.idmypill.com/blog/>http://www.idmypill.com/blog/">http://www.idmypill.com/blog/>http://www.idmypill.com/blog/</a>
 
 **3. CAMERA:**
 
 We use Camera to take pictures of the pill so that we can get the details of the pill using REST services.
+
 
 
 

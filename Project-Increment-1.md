@@ -108,7 +108,7 @@ Below is the link for more information.
 **3. CAMERA:**
 
 We use Camera to take pictures of the pill so that we can get the details of the pill using REST services.
-<h3>Detail Design of Features (using tools)</h3>
+* Detail Design of Features (using tools)
 <h4>WireFrames and Mockups: </h4>
 <h6>Login Page</h6>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Login%20Page(wire%20frame).png" width="450px" height="500px"><br/>
@@ -125,7 +125,7 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <h3>Write User Stories /Use Case/Service description </h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/USE%20CASE%20DIAGRAMS.png" width="450px" height="500px">
 
-<h3>Implementation (using Android/Angular.js/Bootstrap)</h3>
+⋅⋅*<h3>Implementation (using Android/Angular.js/Bootstrap)</h3>
 
 <h6>login.html</h6>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html1.png">
@@ -144,7 +144,7 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <p>Implemented the Camera feature </p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_capture.png"/>
 
-<h3>Deployment </h3>
+⋅⋅*<h3>Deployment </h3>
 <p>Deployed the ionic application in <b>Web and Android </b></p>
 <p>Commands to Deploy in mobile: </p>
 <p><b>>> ionic cordova platform add android </b></p>
@@ -157,14 +157,14 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/REGISTRATION%20PAGE%20(MOBILE%20SCREENSHOT).png" width="450px" height="500px">
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/HOME%20PAGE(MOBILE%20SCREENSHO).png" width="450px" height="500px">
 <p>Pushed the Source code to GitHub and included the Wiki URL to the report</p>
-<h3>Project Management: describe it in terms of the first increment (with ZenHub)</h3>
-<h4>Implementation status report </h4>
-<h4>Work completed</h4>
+⋅⋅*<h3>Project Management: describe it in terms of the first increment (with ZenHub)</h3>
+⋅⋅*<h3>Implementation status report </h3>
+<h3>Work completed</h3>
 <p>Create Issues/tasks for Increment 1:</p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/closedIssues.JPG">
 <p>Burndown chart for Increment 1:</p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment1.JPG">
-<h4>Work to be completed</h4>
+<h3>Work to be completed</h3>
 <h4>Increment 2 Issues</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2_issues.JPG">
 <h4>Increment 3 Issues</h4>

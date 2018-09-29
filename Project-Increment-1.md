@@ -101,6 +101,7 @@ Below is the link for more information.
 <a href="https://lhncbc.nlm.nih.gov/rximage-api"> https://lhncbc.nlm.nih.gov/rximage-api</a>
 
 **2. ID My Pill API Services:**
+
 <a href="http://www.idmypill.com/blog/>http://www.idmypill.com/blog/">http://www.idmypill.com/blog/>http://www.idmypill.com/blog/</a>
 
 **3. CAMERA:**

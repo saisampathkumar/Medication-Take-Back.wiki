@@ -46,14 +46,11 @@ we wish to educate the community and bring awareness to the following issues reg
 
 6. The generated data will be auto-filled.
 
-7. Data which is collected will be saved in the database
+7. Generated Data will be saved in the database
 
 8. Gathering the details of the medication.
 
 9. Generation of the report on daily, weekly, monthly ranges and based on the event place.
-
-10. The data is open to researchers to download.
-
 
 ## Significance:
 

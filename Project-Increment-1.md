@@ -127,8 +127,6 @@ We use Camera to take pictures of the pill so that we can get the details of the
 
 <h3>Implementation (using Android/Angular.js/Bootstrap)</h3>
 <h6>Login Page</h6>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/LOGIN%20PAGE%20(MOBILE%20SCREENSHOT).png" width="450px" height="500px">
-<h6>Login Page</h6>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html.png" width="450px" height="500px">
 <h6>login.html</h6>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html1.png">

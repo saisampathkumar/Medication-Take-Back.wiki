@@ -108,11 +108,38 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <h3>Detail Design of Features (using tools)</h3>
 <h4>WireFrames and Mockups: </h4>
 <h6>Login Page</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Login%20Page(wire%20frame).png" width="450px" height="500px"><br/>
+<h6>Registration Page</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Registration%20Page(wire%20frame).png" width="450px" height="500px">
+<h6>Home Page</h6>
 
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Login%20Page(wire%20frame).png">
-<img src="">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Main%20Page%20(wire%20frame).png" width="450px" height="500px">
+
+<h3>Architecture diagram/Sequence diagram/Class diagram </h3>
+<img src="" width="450px" height="500px">
 
 
+<h3>Write User Stories /Use Case/Service description </h3>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/USE%20CASE%20DIAGRAMS.png" width="450px" height="500px">
 
+<h3>Implementation (using Android/Angular.js/Bootstrap)</h3>
+<h6>Login Page</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/LOGIN%20PAGE%20(MOBILE%20SCREENSHOT).png" width="450px" height="500px">
+<h6>Login Page</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html.png" width="450px" height="500px">
+<h6>login.html</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html1.png">
+<h6>login.ts</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html.png" >
+<h6>Register.html</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/register_html.png"/>
 
+<h6>Register.ts</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/register_ts.png"/>
 
+<h6>Home.html</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_html.png"/>
+
+<h6>Home.ts</h6>
+<p>Implemented the Camera feature </p>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_capture.png"/>

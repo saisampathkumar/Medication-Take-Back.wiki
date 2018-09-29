@@ -140,6 +140,7 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/register_ts.png"/>
 
 <h3>Home.html</h3>
+<p>Home page is generated with Home Page, About Page, Contacts Page using <strong>ionic g page login --tabs</strong></p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_html.png"/>
 
 <h3>Home.ts</h3>

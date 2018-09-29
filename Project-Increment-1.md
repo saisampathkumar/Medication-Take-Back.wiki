@@ -119,15 +119,14 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Main%20Page%20(wire%20frame).png" width="450px" height="500px">
 
 <h3>Architecture diagram/Sequence diagram/Class diagram </h3>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Class%20Diagram%20.png width="450px" height="500px">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Class%20Diagram%20.png" width="450px" height="500px">
 
 
 <h3>Write User Stories /Use Case/Service description </h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/USE%20CASE%20DIAGRAMS.png" width="450px" height="500px">
 
 <h3>Implementation (using Android/Angular.js/Bootstrap)</h3>
-<h6>Login Page</h6>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html.png" width="450px" height="500px">
+
 <h6>login.html</h6>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html1.png">
 <h6>login.ts</h6>
@@ -154,9 +153,22 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <p>Commands to Deploy in web: </p>
 <p><b>>> ionic serve</b></p>
 <h6>Sreenshots after deploying in Android Mobile</h6>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/LOGIN%20PAGE%20(MOBILE%20SCREENSHOT).png">
-
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/REGISTRATION%20PAGE%20(MOBILE%20SCREENSHOT).png">
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/HOME%20PAGE(MOBILE%20SCREENSHO).png">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/LOGIN%20PAGE%20(MOBILE%20SCREENSHOT).png" width="450px" height="500px">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/REGISTRATION%20PAGE%20(MOBILE%20SCREENSHOT).png" width="450px" height="500px">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/HOME%20PAGE(MOBILE%20SCREENSHO).png" width="450px" height="500px">
 <p>Pushed the Source code to GitHub and included the Wiki URL to the report</p>
+<h3>Project Management: describe it in terms of the first increment (with ZenHub)</h3>
+<h4>Implementation status report </h4>
+<h4>Work completed</h4>
+<p>Create Issues/tasks for Increment 1:</p>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/closedIssues.JPG">
+<p>Burndown chart for Increment 1:</p>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment1.JPG">
+<h4>Work to be completed</h4>
+<h4>Incremment 2 Issues</h4>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2_issues.JPG">
+<h4>Incremment 3 Issues</h4>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3_issues.JPG">
+</body>
+</html>
 

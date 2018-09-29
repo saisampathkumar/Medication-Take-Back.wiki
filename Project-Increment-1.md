@@ -95,7 +95,7 @@ Note: Development is in progress for Contact Page & About Page
 
 **1. RX Image API Services:**
 The API request has the form:
-http://rximage.nlm.nih.gov/api/{apiName}/{apiVersion}/{resourcePath}?{parameters}
+http://rximage.nlm.nih.gov/api/{apiName}/{apiVersion}/{resourcePath}?{parameters}<br/>
 Below is the link for more information.
 <a href="https://lhncbc.nlm.nih.gov/rximage-api"> https://lhncbc.nlm.nih.gov/rximage-api</a>
 
@@ -105,6 +105,12 @@ Below is the link for more information.
 **3. CAMERA:**
 
 We use Camera to take pictures of the pill so that we can get the details of the pill using REST services.
+<h3>Detail Design of Features (using tools)</h3>
+<h4>WireFrames and Mockups: </h4>
+<h6>Login Page</h6>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Login%20Page(wire%20frame).png">
+<img src="">
 
 
 

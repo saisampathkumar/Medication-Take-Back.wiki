@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <body>
-<h1 align="center"> MEDICATION TAKEBACK CATALOGING APP</h1>
+<h2 align="center"> MEDICATION TAKEBACK CATALOGING APP</h2>
 <h4><b>Professor:</b> Yug Yung Lee</h4>
 
 <h4>Team Details - Team Id: 1</h4>
@@ -108,11 +108,11 @@ Below is the link for more information.
 **3. CAMERA:**
 
 We use Camera to take pictures of the pill so that we can get the details of the pill using REST services.
-* Detail Design of Features (using tools)
-<h4>WireFrames and Mockups: </h4>
-<h6>Login Page</h6>
+<h2>Detail Design of Features (using tools):</h2>
+<h3>WireFrames and Mockups: </h3>
+<h4>Login Page</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Login%20Page(wire%20frame).png" width="450px" height="500px"><br/>
-<h6>Registration Page</h6>
+<h4>Registration Page</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Registration%20Page(wire%20frame).png" width="450px" height="500px">
 <h6>Home Page</h6>
 
@@ -125,26 +125,26 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <h3>Write User Stories /Use Case/Service description </h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/USE%20CASE%20DIAGRAMS.png" width="450px" height="500px">
 
-⋅⋅*<h3>Implementation (using Android/Angular.js/Bootstrap)</h3>
+<h2>Implementation (using Android/Angular.js/Bootstrap)</h2>
 
-<h6>login.html</h6>
+<h3>login.html</h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html1.png">
-<h6>login.ts</h6>
+<h3>login.ts</h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html.png" >
-<h6>Register.html</h6>
+<h3>Register.html</h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/register_html.png"/>
 
-<h6>Register.ts</h6>
+<h3>Register.ts</h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/register_ts.png"/>
 
-<h6>Home.html</h6>
+<h3>Home.html</h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_html.png"/>
 
-<h6>Home.ts</h6>
+<h3>Home.ts</h3>
 <p>Implemented the Camera feature </p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_capture.png"/>
 
-⋅⋅*<h3>Deployment </h3>
+<h2>Deployment </h2>
 <p>Deployed the ionic application in <b>Web and Android </b></p>
 <p>Commands to Deploy in mobile: </p>
 <p><b>>> ionic cordova platform add android </b></p>
@@ -157,8 +157,8 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/REGISTRATION%20PAGE%20(MOBILE%20SCREENSHOT).png" width="450px" height="500px">
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/HOME%20PAGE(MOBILE%20SCREENSHO).png" width="450px" height="500px">
 <p>Pushed the Source code to GitHub and included the Wiki URL to the report</p>
-⋅⋅*<h3>Project Management: describe it in terms of the first increment (with ZenHub)</h3>
-⋅⋅*<h3>Implementation status report </h3>
+<h2>Project Management: describe it in terms of the first increment (with ZenHub):</h2>
+<h3>Implementation status report </h3>
 <h3>Work completed</h3>
 <p>Create Issues/tasks for Increment 1:</p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/closedIssues.JPG">

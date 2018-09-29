@@ -1,10 +1,8 @@
 <!DOCTYPE html>
 <body>
-### CS5551-Advanced Software Engineering-Project
+<h3 align="center"> MEDICATION TAKEBACK CATALOGING APP</h3>
+<h4><b>Professor:</b> Yug Yung Lee</h4>
 
-### MEDICATION TAKEBACK CATALOGING APP
-
-### **Professor**: Yug Yung Lee
 <h4>Team Details - Team Id: 1</h4>
 <blockquote>
  <p><strong>Name: </strong>Veeresha M Thotigar</p>
@@ -23,13 +21,7 @@
  <p><strong>Name: </strong>Vidyullatha Lakshmi Kaza </p>
 <p><strong>Class Id: </strong>26</p>
  </blockquote>
-### CS5551-Advanced Software Engineering-Project
-
-### MEDICATION TAKEBACK CATALOGING APP
-
-### **Professor**: Yug Yung Lee
-
-## Introduction:
+<h4>Introduction:</h4>
 
    Unused home medications serve as a source for poisonings, abuse, and misuse. Leftover medications include two primary categories: over-the-counter and prescription products, with prescription further classified as non-controlled or controlled substances.
 
@@ -87,15 +79,17 @@ we wish to educate the community and bring awareness to the following issues reg
 
 4. Keeping our environment clean of toxins from medications. 
 
-## SCREENS
+## Screens:
+<h5> For Increment - 1  we have developed the following pages:</h5>
 
 1. Login Page
 
 2. Registration Page
 
-3. Contact Us
+3. Contact Us 
 
-4. About Us
+4. About Us 
+Note: Development is in progress for Contact Page & About Page
 
 ## Existing services and Widgets:
 
@@ -103,16 +97,17 @@ we wish to educate the community and bring awareness to the following issues reg
 
 Please check the following link for more information.
 
-( https://lhncbc.nlm.nih.gov/rximage-api)
+<a href="https://lhncbc.nlm.nih.gov/rximage-api"> https://lhncbc.nlm.nih.gov/rximage-api</a>
 
 **2. ID My Pill API Services:**
 
 Please check the following link for more information.
 
-http://www.idmypill.com/blog/
+<a href="http://www.idmypill.com/blog/>http://www.idmypill.com/blog/</a>
 
 **3. CAMERA:**
 
-We use Camera to take pictures of the pill so that we can get the details of the pill using API.
+We use Camera to take pictures of the pill so that we can get the details of the pill using REST services .
+
 
 

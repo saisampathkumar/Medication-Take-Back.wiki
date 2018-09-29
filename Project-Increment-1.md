@@ -119,7 +119,7 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Main%20Page%20(wire%20frame).png" width="450px" height="500px">
 
 <h3>Architecture diagram/Sequence diagram/Class diagram </h3>
-<img src="" width="450px" height="500px">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/Class%20Diagram%20.png width="450px" height="500px">
 
 
 <h3>Write User Stories /Use Case/Service description </h3>
@@ -144,3 +144,19 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <h6>Home.ts</h6>
 <p>Implemented the Camera feature </p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_capture.png"/>
+
+<h3>Deployment </h3>
+<p>Deployed the ionic application in <b>Web and Android </b></p>
+<p>Commands to Deploy in mobile: </p>
+<p><b>>> ionic cordova platform add android </b></p>
+<p><b>>> ionic cordova build android </b></p>
+
+<p>Commands to Deploy in web: </p>
+<p><b>>> ionic serve</b></p>
+<h6>Sreenshots after deploying in Android Mobile</h6>
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/LOGIN%20PAGE%20(MOBILE%20SCREENSHOT).png">
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/REGISTRATION%20PAGE%20(MOBILE%20SCREENSHOT).png">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/HOME%20PAGE(MOBILE%20SCREENSHO).png">
+<p>Pushed the Source code to GitHub and included the Wiki URL to the report</p>
+

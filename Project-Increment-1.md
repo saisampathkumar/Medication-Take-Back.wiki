@@ -171,8 +171,8 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3_issues.JPG">
 
 <h4>Bibliography</h4>
-<a href="https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/</a>
-<a href="https://ionicframework.com/docs/intro/tutorial/">https://ionicframework.com/docs/intro/tutorial/</a>
+<ul><li><a href="https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/</a></li><br/>
+<li><a href="https://ionicframework.com/docs/intro/tutorial/">https://ionicframework.com/docs/intro/tutorial/</a></li></ul>
 
 </body>
 </html>

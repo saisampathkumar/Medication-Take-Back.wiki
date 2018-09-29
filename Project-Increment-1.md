@@ -178,7 +178,7 @@ We use Camera to take pictures of the pill so that we can get the details of the
 <h4>Bibliography</h4>
 <ul><li><a href="https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/</a></li><br/>
 <li><a href="https://ionicframework.com/docs/intro/tutorial/">https://ionicframework.com/docs/intro/tutorial/</a></li></ul>
-
+<p>Source Code link:</p><li><a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages">https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages</a></li>
 </body>
 </html>
 

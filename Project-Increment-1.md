@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <body>
-<h3 align="center"> MEDICATION TAKEBACK CATALOGING APP</h3>
+<h1 align="center"> MEDICATION TAKEBACK CATALOGING APP</h1>
 <h4><b>Professor:</b> Yug Yung Lee</h4>
 
 <h4>Team Details - Team Id: 1</h4>

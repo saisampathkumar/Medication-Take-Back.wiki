@@ -113,6 +113,52 @@ Note: Development is in progress for Contact Page & About Page
 
 <h2>Implementation (using Android/Angular.js/Bootstrap)</h2>
 
+<h3>Login Page Code Snippet</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/login.png" >
+
+<h3>User Registration Page Code Snippet</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/register%20page.png" >
+
+<h3>Event Page Page Code Snippet</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/events%20page.png" >
+
+<h3>Event Creation Page Code Snippet</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/events%20create.png" >
+
+<h3>Join Event Page Code Snippet</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/joins%20page.png" >
+
+<h3>Drug Data Loader Page Code Snippet</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/drug%20data%20loader.PNG" >
+
+<h3>Drug Data Loader Page Code Snippet</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/drug%20data%20loader.PNG" >
+
+<h2>Server Side:REST Api's</h2>
+
+<h3>App:</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/app.png" >
+
+<h3>User Controller:</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/usersctrl.PNG" >
+
+<h3>Event Controller:</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/eventsctrl.PNG" >
+
+<h3>Product Controller:</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/drugCtrl.PNG" >
+
 <h2>Project Management: describe it in terms of the first increment (with ZenHub):</h2>
 <h3>Implementation status report </h3>
 <h3>Work completed</h3>

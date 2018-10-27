@@ -92,22 +92,6 @@ The motivation of our project is to educate the community and bring awareness to
 4. About Us 
 Note: Development is in progress for Contact Page & About Page
 
-## Existing services and Widgets:
-
-**1. RX Image API Services:**
-
-The API request has the form:
-http://rximage.nlm.nih.gov/api/{apiName}/{apiVersion}/{resourcePath}?{parameters}<br/>
-Below is the link for more information.
-<a href="https://lhncbc.nlm.nih.gov/rximage-api"> https://lhncbc.nlm.nih.gov/rximage-api</a>
-
-**2. ID My Pill API Services:**
-
-<a href="http://www.idmypill.com/blog/>http://www.idmypill.com/blog/">http://www.idmypill.com/blog/>http://www.idmypill.com/blog/</a>
-
-**3. CAMERA:**
-
-We use Camera to take pictures of the pill so that we can get the details of the pill using REST services.
 <h2>Detail Design of Features (using tools):</h2>
 <h3>WireFrames and Mockups: </h3>
 <h4>Login Page</h4>

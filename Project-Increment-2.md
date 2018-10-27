@@ -113,37 +113,6 @@ Note: Development is in progress for Contact Page & About Page
 
 <h2>Implementation (using Android/Angular.js/Bootstrap)</h2>
 
-<h3>login.html</h3>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html1.png">
-<h3>login.ts</h3>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/login_html.png" >
-<h3>Register.html</h3>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/register_html.png"/>
-
-<h3>Register.ts</h3>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/register_ts.png"/>
-
-<h3>Home.html</h3>
-<p>Home page is generated with Home Page, About Page, Contacts Page using <strong>ionic g page login --tabs</strong></p>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_html.png"/>
-
-<h3>Home.ts</h3>
-<p>Implemented the Camera feature </p>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increment%201_code_snippets/home_capture.png"/>
-
-<h2>Deployment </h2>
-<p>Deployed the ionic application in <b>Web and Android </b></p>
-<p>Commands to Deploy in mobile: </p>
-<p><b>>> ionic cordova platform add android </b></p>
-<p><b>>> ionic cordova build android </b></p>
-
-<p>Commands to Deploy in web: </p>
-<p><b>>> ionic serve</b></p>
-<h6>Sreenshots after deploying in Android Mobile</h6>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/LOGIN%20PAGE%20(MOBILE%20SCREENSHOT).png" width="450px" height="500px">
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/REGISTRATION%20PAGE%20(MOBILE%20SCREENSHOT).png" width="450px" height="500px">
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/home.jpg" width="450px" height="500px">
-<p>Pushed the Source code to GitHub and included the Wiki URL to the report</p>
 <h2>Project Management: describe it in terms of the first increment (with ZenHub):</h2>
 <h3>Implementation status report </h3>
 <h3>Work completed</h3>

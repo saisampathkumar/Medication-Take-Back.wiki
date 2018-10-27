@@ -159,6 +159,27 @@ Note: Development is in progress for Contact Page & About Page
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/drugCtrl.PNG" >
 
+<h2>Outputs:</h2>
+
+<h3>Login and Register</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/loginandregister.png">
+
+<h3>Event:</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/Events.PNG">
+
+<h3>Product Log Details</h3>
+
+<h4> 1. Product Search: </h4>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/log1.png">
+
+<h4> 2. Product Details Log: </h4>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/log2.png">
+
+
 <h2>Project Management: describe it in terms of the first increment (with ZenHub):</h2>
 <h3>Implementation status report </h3>
 <h3>Work completed</h3>

@@ -193,11 +193,11 @@ Note: Development is in progress for Contact Page & About Page
 <p>Burndown chart for Increment 1:</p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment1.JPG">
 
-<h4>Increment 2 </h4>
-
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2_issues.JPG">
-
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2.JPG">
+<h3>Increment 2 </h3>
+<p>Create Issues/tasks for Increment 2:</p>
+<img src="">
+<p>Burndown chart for Increment 2:</p>
+<img src="">
 
 <h3>Work to be completed</h3>
 
@@ -206,9 +206,12 @@ Note: Development is in progress for Contact Page & About Page
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3.JPG">
 
 <h4>Bibliography</h4>
-<ul><li><a href="https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/</a></li><br/>
-<li><a href="https://ionicframework.com/docs/intro/tutorial/">https://ionicframework.com/docs/intro/tutorial/</a></li></ul>
+<ul>
+<li><a href="https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/"></a></li><br/>
+<li><a href="https://nodejs.org/en/"></a></li><br/>
+<li><a href="https://www.mongodb.com/"></a></li></ul>
+<li><a href="https://www.drugbank.ca/"></a></li><br/>
 <p>Source Code link:</p>
-<a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages">https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages</a>
+<a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages">https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages"></a>
 </body>
 </html>

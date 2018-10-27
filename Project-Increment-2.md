@@ -160,6 +160,7 @@ On search of the product, its details are retrieved and auto-filled in the form 
 <h3>App: MongoDB connection, Schema initilization, controller imports</h3>
 
 In Node JS, app.js is the main server file where express is initialised and incorporates the CORS. A logic for local database connection, schema initialization and controller imports are as shown below.
+
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/app.png" >
 
 <h3>User Controller:</h3>

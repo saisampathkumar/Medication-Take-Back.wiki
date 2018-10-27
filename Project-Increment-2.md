@@ -164,15 +164,23 @@ In Node JS, app.js is the main server file where express is initialised and inco
 
 <h3>User Controller:</h3>
 
-<h4>GET : </h4>/users/search
-<h4>POST: </h4>/users/create
+<h5>GET : /users/search</h5>
+<h5>POST: /users/create</h5>
+
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/usersctrl.PNG" >
 
 <h3>Event Controller:</h3>
 
+<h5>GET : /events/search/users</h5>
+<h5>POST: /events/create</h5>
+<h5>PUT: /event/update/users</h5>
+
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/eventsctrl.PNG" >
 
 <h3>Product Controller:</h3>
+
+<h5>GET : /drug/search</h5>
+<h5>POST: /product/create</h5>
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/drugCtrl.PNG" >
 

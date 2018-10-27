@@ -113,6 +113,10 @@ Note: Development is in progress for Contact Page & About Page
 
 <h2>Implementation (using Android/Angular.js/Bootstrap)</h2>
 
+<h3>Fire Base Page Code Snippet</h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/Firebase%20plugins.PNG" >
+
 <h3>Login Page Code Snippet</h3>
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/login.png" >
@@ -207,10 +211,11 @@ Note: Development is in progress for Contact Page & About Page
 
 <h4>Bibliography</h4>
 <ul>
-<li><a href="https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/"></a></li><br/>
-<li><a href="https://nodejs.org/en/"></a></li><br/>
-<li><a href="https://www.mongodb.com/"></a></li></ul>
-<li><a href="https://www.drugbank.ca/"></a></li><br/>
+<li>https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/</li><br/>
+<li>https://nodejs.org/en/</li><br/>
+<li>https://www.mongodb.com/</li><br/>
+<li>https://www.drugbank.ca/</li><br/>
+</ul>
 <p>Source Code link:</p>
 <a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages">https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages"></a>
 </body>

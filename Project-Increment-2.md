@@ -179,6 +179,11 @@ Note: Development is in progress for Contact Page & About Page
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/log2.png">
 
+<h3> About Page </h3>
+
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/About.PNG">
+
+
 
 <h2>Project Management: describe it in terms of the first increment (with ZenHub):</h2>
 <h3>Implementation status report </h3>
@@ -187,10 +192,15 @@ Note: Development is in progress for Contact Page & About Page
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/closedIssues.JPG">
 <p>Burndown chart for Increment 1:</p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment1.JPG">
-<h3>Work to be completed</h3>
-<h4>Increment 2 Issues</h4>
+
+<h4>Increment 2 </h4>
+
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2_issues.JPG">
+
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment2.JPG">
+
+<h3>Work to be completed</h3>
+
 <h4>Increment 3 Issues</h4>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3_issues.JPG">
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3.JPG">

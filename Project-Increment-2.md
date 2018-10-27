@@ -242,6 +242,6 @@ In Node JS, app.js is the main server file where express is initialised and inco
 <li>https://www.drugbank.ca/</li>
 </ul>
 <p>Source Code link:</p>
-<a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages">https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/"></a>
+<a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/"> Source code link</a>
 </body>
 </html>

@@ -209,9 +209,9 @@ On search of the product, its details are retrieved and auto-filled in the form 
 
 <h3>Increment 2 </h3>
 <p>Create Issues/tasks for Increment 2:</p>
-<img src="">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/incre2Zenhub_closed.PNG">
 <p>Burndown chart for Increment 2:</p>
-<img src="">
+<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/incre2Zenhub.PNG">
 
 <h3>Work to be completed</h3>
 

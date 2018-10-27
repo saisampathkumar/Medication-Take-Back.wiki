@@ -144,7 +144,10 @@ Event creation page form provides the input field for event details, the entered
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/events%20create.png" >
 
-<h3>Join Event Page Code Snippet</h3>
+<h3>Join Event Page</h3>
+
+Other events that are created by other users are listed here, if interested the current logged in user can join in the events listed. Below code snippet: shows left list page and at the right logic to join 
+ event.
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/joins%20page.png" >
 
@@ -233,12 +236,12 @@ In Node JS, app.js is the main server file where express is initialised and inco
 
 <h4>Bibliography</h4>
 <ul>
-<li>https://ionicframework.com/docs/native/camera/">https://ionicframework.com/docs/native/camera/</li><br/>
-<li>https://nodejs.org/en/</li><br/>
-<li>https://www.mongodb.com/</li><br/>
-<li>https://www.drugbank.ca/</li><br/>
+<li>https://ionicframework.com/docs/native/camera/</li>
+<li>https://nodejs.org/en/</li>
+<li>https://www.mongodb.com/</li>
+<li>https://www.drugbank.ca/</li>
 </ul>
 <p>Source Code link:</p>
-<a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages">https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages"></a>
+<a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/client/src/pages">https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/"></a>
 </body>
 </html>

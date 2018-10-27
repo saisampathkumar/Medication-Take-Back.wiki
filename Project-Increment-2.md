@@ -87,10 +87,17 @@ The motivation of our project is to educate the community and bring awareness to
 
 2. Registration Page
 
-3. Contact Us 
+3. About Us
 
-4. About Us 
-Note: Development is in progress for Contact Page & About Page
+<h5> For Increment - 2  we have developed the following pages:</h5>
+
+1. Events home page
+
+2. Events create page
+
+3. Events join page
+
+4. Product log page
 
 <h2>Detail Design of Features (using tools):</h2>
 <h3>WireFrames and Mockups: </h3>
@@ -111,25 +118,29 @@ Note: Development is in progress for Contact Page & About Page
 <h3>Write User Stories /Use Case/Service description </h3>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/USE%20CASE%20DIAGRAMS.png" >
 
-<h2>Implementation (using Android/Angular.js/Bootstrap)</h2>
+<h2>Implementation (using Ionic 3,Angular, Node Js,MongoDB)</h2>
 
-<h3>Fire Base Page Code Snippet</h3>
+<h3>Fire Base Page</h3>
+
+In Ionic 3, authentication and registering the application users is done by using the firebase service. Below is the code snippet to initialize the firebase.
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/Firebase%20plugins.PNG" >
 
-<h3>Login Page Code Snippet</h3>
+<h3>Login Page</h3>
+
+Login page form provides the input field for username and password, the entered credentials are validated on function calling SignIn(). Below code snippet: left form page and at the right logic to validate.
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/login.png" >
 
-<h3>User Registration Page Code Snippet</h3>
+<h3>User Registration Page</h3>
+
+Registration page form provides the input field for username details, the entered details are validated and saved on function calling register(). Below code snippet: shows left form page and at the right logic to validate and save details.
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/register%20page.png" >
 
-<h3>Event Page Page Code Snippet</h3>
+<h3>Event Creation Page</h3>
 
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/events%20page.png" >
-
-<h3>Event Creation Page Code Snippet</h3>
+Event creation page form provides the input field for event details, the entered details are saved on function calling createEvent(). Below code snippet: shows left form page and at the right logic to save details.
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/events%20create.png" >
 
@@ -137,13 +148,12 @@ Note: Development is in progress for Contact Page & About Page
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/joins%20page.png" >
 
-<h3>Drug Data Loader Page Code Snippet</h3>
+<h3>Pruduct search and details save page</h3>
+
+On search of the product, its details are retrieved and auto-filled in the form fields, later user can edit and save the product details on function calling drugData(). Below code snippet: shows left form page and at the right logic to save details.
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/drug%20data%20loader.PNG" >
 
-<h3>Drug Data Loader Page Code Snippet</h3>
-
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/drug%20data%20loader.PNG" >
 
 <h2>Server Side:REST Api's</h2>
 

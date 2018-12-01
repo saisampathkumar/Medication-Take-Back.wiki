@@ -99,22 +99,15 @@ The motivation of our project is to educate the community and bring awareness to
 
 4. Product log page
 
-<h5> For Increment - 3  we have developed the following:</h5>
+<h5> For Increment - 3  we have developed the following pages:</h5>
 
-1. Adding the user by admin
+1. Chat Page
 
 2. Barcode Generation
 
-We generally use barcodes to prevent human errors in the distribution of prescription medications in hospitals, pharmacy etc
+3. Event Page
 
-3. Reports Generation
-
-Whenever an event happens at the end of the day volunteers used to generate reports which include all the details of the medication collected in order to submit to the higher officials, research teams etc. We can generate reports of the previous events whenever we require.
-
-4. Details of the Event
-
-In the event page, we will display all the ongoing events and upcoming events of medication take back. 
-
+4. Report page
 
 <h2>Detail Design of Features (using tools):</h2>
 <h3>WireFrames and Mockups: </h3>
@@ -236,11 +229,13 @@ In Node JS, app.js is the main server file where express is initialised and inco
 
 Report-1
 
-![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/report%201.PNG)
+<img
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/report%201.PNG">
 
 Report-2
 
-![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Report%202.PNG)
+<img
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Report%202.PNG">
 
 
 

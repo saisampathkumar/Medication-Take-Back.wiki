@@ -6,16 +6,16 @@ Team Members
 
 Name: **Veeresha M Thotigar**
 
-Class Id: **53**
+Class ID: **53**
 
 Name: **Sai Sampath Kumar Raigiri**
 
-Class Id: **41**
+Class ID: **41**
 
 Name: **Vineetha Gummadi**
 
-Class Id: **15**
+Class ID: **15**
 
 Name: **Vidyullatha Lakshmi Kaza**
 
-Class Id: **26**
+Class ID: **26**

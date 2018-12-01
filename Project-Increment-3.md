@@ -99,6 +99,23 @@ The motivation of our project is to educate the community and bring awareness to
 
 4. Product log page
 
+<h5> For Increment - 3  we have developed the following:</h5>
+
+1. Adding the user by admin
+
+2. Barcode Generation
+
+We generally use barcodes to prevent human errors in the distribution of prescription medications in hospitals, pharmacy etc
+
+3. Reports Generation
+
+Whenever an event happens at the end of the day volunteers used to generate reports which include all the details of the medication collected in order to submit to the higher officials, research teams etc. We can generate reports of the previous events whenever we require.
+
+4. Details of the Event
+
+In the event page, we will display all the ongoing events and upcoming events of medication take back. 
+
+
 <h2>Detail Design of Features (using tools):</h2>
 <h3>WireFrames and Mockups: </h3>
 <h4>Login Page</h4>
@@ -198,6 +215,9 @@ In Node JS, app.js is the main server file where express is initialised and inco
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/Events.PNG">
 
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Volunteers.PNG)
+
+
 <h3>Product Log Details</h3>
 
 <h4> 1. Product Search: </h4>
@@ -211,6 +231,16 @@ In Node JS, app.js is the main server file where express is initialised and inco
 <h3> About Page </h3>
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/About.PNG">
+
+<h3> Report Generation </h3>
+
+Report-1
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/report%201.PNG)
+
+Report-2
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Report%202.PNG)
 
 
 
@@ -228,11 +258,17 @@ In Node JS, app.js is the main server file where express is initialised and inco
 <p>Burndown chart for Increment 2:</p>
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/incre2Zenhub.PNG">
 
-<h3>Work to be completed</h3>
 
-<h4>Increment 3 Issues</h4>
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3_issues.JPG">
-<img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%201/ZenHub/increment3.JPG">
+<h3>Increment 3 </h3>
+
+<p>Create Issues/tasks for Increment 3:</p>
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Issues%20and%20pull%20request.PNG)
+
+<p>Burndown chart for Increment 3:</p>
+
+![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/ZenHub%20BurnDown.PNG)
+
 
 <h4>Bibliography</h4>
 <ul>

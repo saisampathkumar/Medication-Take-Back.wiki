@@ -264,12 +264,12 @@ src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/mast
 <p>Create Issues/tasks for Increment 3:</p>
 
 <img
-src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Issues%20and%20pull%20request.PNG">
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%203/Issues%20and%20pull%20request.PNG">
 
 <p>Burndown chart for Increment 3:</p>
 
 <img
-src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/ZenHub%20BurnDown.PNG">
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%203/ZenHub%20BurnDown.PNG">
 
 
 <h4>Bibliography</h4>

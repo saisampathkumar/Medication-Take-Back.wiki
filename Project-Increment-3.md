@@ -227,15 +227,20 @@ In Node JS, app.js is the main server file where express is initialised and inco
 
 <h3> Report Generation </h3>
 
+<h3> Chat Page </h3>
+
+<img
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%203/Chat%20Page.jpeg">
+
 Report-1
 
 <img
-src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/report%201.PNG">
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%203/report%201.PNG">
 
 Report-2
 
 <img
-src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Report%202.PNG">
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%203/Report%202.PNG">
 
 
 
@@ -258,11 +263,13 @@ src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/mast
 
 <p>Create Issues/tasks for Increment 3:</p>
 
-![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Issues%20and%20pull%20request.PNG)
+<img
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/Issues%20and%20pull%20request.PNG">
 
 <p>Burndown chart for Increment 3:</p>
 
-![](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/ZenHub%20BurnDown.PNG)
+<img
+src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/Increament%203/ZenHub%20BurnDown.PNG">
 
 
 <h4>Bibliography</h4>

@@ -225,12 +225,12 @@ In Node JS, app.js is the main server file where express is initialised and inco
 
 <img src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%202/About.PNG">
 
-<h3> Report Generation </h3>
-
 <h3> Chat Page </h3>
 
 <img
 src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%203/Chat%20Page.jpeg">
+
+<h3> Report Generation </h3>
 
 Report-1
 

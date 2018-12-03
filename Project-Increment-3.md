@@ -271,6 +271,13 @@ src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/mast
 <img
 src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/Documentation/INCREMENT%203/ZenHub%20BurnDown.PNG">
 
+<h4>Cloud deployment link</h4>
+
+[Medication-take-back](https://medication-take-back.herokuapp.com/)
+
+<h4>Android deployment link</h4>
+
+[Android APK](https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/master/APK/app-debug.apk)
 
 <h4>Bibliography</h4>
 <ul>
@@ -279,7 +286,7 @@ src="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/blob/mast
 <li>https://www.mongodb.com/</li>
 <li>https://www.drugbank.ca/</li>
 </ul>
-<p>Source Code link:</p>
+<h5>Source Code link:</h5>
 <a href="https://github.com/saisampathkumar/CS5551_WebKrakers_ProjectTeam1/tree/master/src/"> Source code link</a>
 </body>
 </html>
